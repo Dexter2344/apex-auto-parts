@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: apex-auto-parts-api
+    runtime: python
+    rootDir: backend
+    buildCommand: ""
+    startCommand: python3 server.py $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"

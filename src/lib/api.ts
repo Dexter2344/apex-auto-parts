@@ -7,6 +7,25 @@ import { DEMO_VEHICLE_PLATES, PRODUCTS, type Product } from '../data/products';
 export const API_BASE_URL: string =
   (import.meta.env?.VITE_API_URL as string | undefined)?.replace(/\/+$/, '') || 'http://localhost:4000/api';
 
+
+/** Fetch live backend; on network/HTTP failure fall back to mock so preview still works. */
+async function apiFetch<T>(path: string, init: RequestInit | undefined, mock: () => Promise<T>): Promise<T> {
+  try {
+    const res = await fetch(`${API_BASE_URL}${path}`, {
+      ...init,
+      headers: { 'Content-Type': 'application/json', ...(init?.headers || {}) },
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error((data as { error?: string }).error || `API ${res.status}`);
+    return data as T;
+  } catch (err) {
+    // Validation errors from a reachable backend should surface; unreachable backend falls back.
+    if (err instanceof TypeError) return mock();
+    throw err;
+  }
+}
+const post = (body: unknown): RequestInit => ({ method: 'POST', body: JSON.stringify(body) });
+
 const delay = (ms = 420) => new Promise((resolve) => setTimeout(resolve, ms));
 
 export interface CartOrderItem {
@@ -138,7 +157,7 @@ export function productMatchesVehicle(product: Product, make?: string, model?: s
  * POST ${API_BASE_URL}/orders
  * Mock implementation for frontend preview; swap body with fetch(`${API_BASE_URL}/orders`, ...) when backend is live.
  */
-export async function createOrder(payload: CreateOrderPayload): Promise<OrderConfirmation> {
+async function mockCreateOrder(payload: CreateOrderPayload): Promise<OrderConfirmation> {
   await delay(550);
   if (!payload.items.length) {
     throw new Error('Your basket is empty.');
@@ -166,7 +185,7 @@ export async function createOrder(payload: CreateOrderPayload): Promise<OrderCon
  * POST ${API_BASE_URL}/fitment/check
  * Resolves UK registration plate (DVLA / TecDoc lookup on real backend) or Make/Model/Year/Engine.
  */
-export async function checkFitment(query: FitmentQuery): Promise<FitmentResponse> {
+async function mockCheckFitment(query: FitmentQuery): Promise<FitmentResponse> {
   await delay(380);
   let resolvedMake = query.make || '';
   let resolvedModel = query.model || '';
@@ -225,7 +244,7 @@ export async function checkFitment(query: FitmentQuery): Promise<FitmentResponse
 /**
  * GET ${API_BASE_URL}/orders/track?orderId=...&postcode=...
  */
-export async function trackOrder(orderId: string, postcode: string): Promise<TrackOrderResponse> {
+async function mockTrackOrder(orderId: string, postcode: string): Promise<TrackOrderResponse> {
   await delay(420);
   const cleanId = orderId.trim().toUpperCase();
   if (!cleanId.startsWith('APX-') && cleanId.length < 5) {
@@ -272,7 +291,7 @@ export async function trackOrder(orderId: string, postcode: string): Promise<Tra
 /**
  * POST ${API_BASE_URL}/newsletter/subscribe
  */
-export async function subscribeNewsletter(email: string): Promise<{ message: string }> {
+async function mockSubscribeNewsletter(email: string): Promise<{ message: string }> {
   await delay(350);
   if (!email.includes('@') || !email.includes('.')) {
     throw new Error('Please enter a valid email address.');
@@ -285,7 +304,7 @@ export async function subscribeNewsletter(email: string): Promise<{ message: str
 /**
  * POST ${API_BASE_URL}/contact
  */
-export async function sendContactMessage(payload: ContactPayload): Promise<{ ticketRef: string; message: string }> {
+async function mockSendContactMessage(payload: ContactPayload): Promise<{ ticketRef: string; message: string }> {
   await delay(460);
   if (!payload.name.trim() || !payload.email.includes('@') || payload.message.trim().length < 10) {
     throw new Error('Please complete your name, valid email, and message (at least 10 characters).');
@@ -300,7 +319,7 @@ export async function sendContactMessage(payload: ContactPayload): Promise<{ tic
 /**
  * POST ${API_BASE_URL}/services/book
  */
-export async function bookWorkshopService(payload: WorkshopBookingPayload): Promise<{ bookingRef: string; message: string }> {
+async function mockBookWorkshopService(payload: WorkshopBookingPayload): Promise<{ bookingRef: string; message: string }> {
   await delay(480);
   if (!payload.fullName.trim() || !payload.regPlate.trim() || !payload.preferredDate) {
     throw new Error('Please provide your name, registration plate, and preferred fitting date.');
@@ -315,7 +334,7 @@ export async function bookWorkshopService(payload: WorkshopBookingPayload): Prom
 /**
  * POST ${API_BASE_URL}/auth/login
  */
-export async function loginAccount(creds: AccountCredentials): Promise<AccountSession> {
+async function mockLoginAccount(creds: AccountCredentials): Promise<AccountSession> {
   await delay(400);
   if (!creds.email.includes('@') || creds.password.length < 6) {
     throw new Error('Enter a valid email and password (minimum 6 characters).');
@@ -334,7 +353,7 @@ export async function loginAccount(creds: AccountCredentials): Promise<AccountSe
 /**
  * POST ${API_BASE_URL}/auth/register
  */
-export async function registerAccount(creds: AccountCredentials): Promise<AccountSession> {
+async function mockRegisterAccount(creds: AccountCredentials): Promise<AccountSession> {
   await delay(450);
   if (!creds.fullName || !creds.email.includes('@') || creds.password.length < 6) {
     throw new Error('Provide full name, valid email, and password (minimum 6 characters).');
@@ -346,4 +365,30 @@ export async function registerAccount(creds: AccountCredentials): Promise<Accoun
     accountTier: 'Enthusiast Member',
     defaultVehicleReg: creds.defaultVehicleReg?.toUpperCase() || undefined,
   };
+}
+
+// ---- Live-wired exports (fetch backend, mock fallback) ----
+export async function createOrder(payload: CreateOrderPayload): Promise<OrderConfirmation> {
+  return apiFetch('/orders', post(payload), () => mockCreateOrder(payload));
+}
+export async function checkFitment(query: FitmentQuery): Promise<FitmentResponse> {
+  return apiFetch('/fitment/check', post(query), () => mockCheckFitment(query));
+}
+export async function trackOrder(orderId: string, postcode: string): Promise<TrackOrderResponse> {
+  return apiFetch(`/orders/track?orderId=${encodeURIComponent(orderId)}&postcode=${encodeURIComponent(postcode)}`, undefined, () => mockTrackOrder(orderId, postcode));
+}
+export async function subscribeNewsletter(email: string): Promise<{ message: string }> {
+  return apiFetch('/newsletter/subscribe', post({ email }), () => mockSubscribeNewsletter(email));
+}
+export async function sendContactMessage(payload: ContactPayload): Promise<{ ticketRef: string; message: string }> {
+  return apiFetch('/contact', post(payload), () => mockSendContactMessage(payload));
+}
+export async function bookWorkshopService(payload: WorkshopBookingPayload): Promise<{ bookingRef: string; message: string }> {
+  return apiFetch('/services/book', post(payload), () => mockBookWorkshopService(payload));
+}
+export async function loginAccount(creds: AccountCredentials): Promise<AccountSession> {
+  return apiFetch('/auth/login', post(creds), () => mockLoginAccount(creds));
+}
+export async function registerAccount(creds: AccountCredentials): Promise<AccountSession> {
+  return apiFetch('/auth/register', post(creds), () => mockRegisterAccount(creds));
 }

@@ -1,0 +1,724 @@
+{
+  "products": [
+    {
+      "id": "brembo-p06088-pads",
+      "sku": "BRM-P06088-FR",
+      "name": "Brembo Prime Ceramic Front Brake Pads (Set of 4)",
+      "brand": "Brembo",
+      "category": "brakes",
+      "price": 64.99,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2015,
+          "yearTo": 2024
+        },
+        {
+          "make": "BMW",
+          "model": "1 Series (F20/F40)",
+          "yearFrom": 2015,
+          "yearTo": 2024
+        },
+        {
+          "make": "Audi",
+          "model": "A4 / S4 (B9)",
+          "yearFrom": 2016,
+          "yearTo": 2024
+        }
+      ]
+    },
+    {
+      "id": "brembo-gt-6pot-kit",
+      "sku": "BRM-1N18001A",
+      "name": "Brembo GT 6-Piston Monoblock Big Brake Kit (365mm)",
+      "brand": "Brembo",
+      "category": "brakes",
+      "price": 1249.0,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "M2 / M3 / M4 (F80/G80)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        },
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2015,
+          "yearTo": 2025
+        }
+      ]
+    },
+    {
+      "id": "brembo-xtra-340-discs",
+      "sku": "BRM-09C3981X",
+      "name": "Brembo Xtra UV-Coated Drilled Front Brake Discs (Pair)",
+      "brand": "Brembo",
+      "category": "brakes",
+      "price": 168.0,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2013,
+          "yearTo": 2024
+        },
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        }
+      ]
+    },
+    {
+      "id": "ebc-yellowstuff-rear",
+      "sku": "EBC-DP42130R",
+      "name": "EBC Yellowstuff Fast-Road Rear Brake Pads",
+      "brand": "Brembo",
+      "category": "brakes",
+      "price": 89.5,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2024
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2015,
+          "yearTo": 2024
+        },
+        {
+          "make": "Ford",
+          "model": "Focus ST / RS (Mk3/Mk4)",
+          "yearFrom": 2015,
+          "yearTo": 2023
+        }
+      ]
+    },
+    {
+      "id": "goodridge-braided-lines",
+      "sku": "GDR-SBW0905-4",
+      "name": "Goodridge Stainless Braided Brake Hose Kit (4-Line)",
+      "brand": "Brembo",
+      "category": "brakes",
+      "price": 78.99,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2012,
+          "yearTo": 2024
+        },
+        {
+          "make": "Ford",
+          "model": "Fiesta ST (Mk8)",
+          "yearFrom": 2018,
+          "yearTo": 2024
+        }
+      ]
+    },
+    {
+      "id": "motul-rbf600-fluid",
+      "sku": "MTL-100949-2L",
+      "name": "Motul RBF 600 Factory Line Brake Fluid (2 \u00d7 500ml)",
+      "brand": "Brembo",
+      "category": "brakes",
+      "price": 34.99,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "All Models",
+          "yearFrom": 2005,
+          "yearTo": 2026
+        },
+        {
+          "make": "Volkswagen",
+          "model": "All Models",
+          "yearFrom": 2005,
+          "yearTo": 2026
+        },
+        {
+          "make": "Porsche",
+          "model": "All Models",
+          "yearFrom": 2005,
+          "yearTo": 2026
+        }
+      ]
+    },
+    {
+      "id": "bosch-oil-filter-p7159",
+      "sku": "BSH-F026407159",
+      "name": "Bosch P7159 OE Synthetic Oil Filter Cartridge",
+      "brand": "Bosch",
+      "category": "filters",
+      "price": 12.49,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2015,
+          "yearTo": 2025
+        },
+        {
+          "make": "BMW",
+          "model": "1 Series (F20/F40)",
+          "yearFrom": 2015,
+          "yearTo": 2025
+        },
+        {
+          "make": "Mercedes-Benz",
+          "model": "C-Class / C63 (W205)",
+          "yearFrom": 2016,
+          "yearTo": 2023
+        }
+      ]
+    },
+    {
+      "id": "kn-typhoon-intake-ea888",
+      "sku": "KN-333005-IND",
+      "name": "K&N High-Flow Conical Air Filter & Cold Intake Kit",
+      "brand": "K&N",
+      "category": "filters",
+      "price": 214.99,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2015,
+          "yearTo": 2025
+        }
+      ]
+    },
+    {
+      "id": "bosch-activated-cabin-filter",
+      "sku": "BSH-1987435542",
+      "name": "Bosch FILTER+ Activated Carbon Cabin Pollen Filter",
+      "brand": "Bosch",
+      "category": "filters",
+      "price": 21.99,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2013,
+          "yearTo": 2025
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        }
+      ]
+    },
+    {
+      "id": "ngk-laser-iridium-plugs",
+      "sku": "NGK-PLFER7A8EG-4",
+      "name": "NGK Laser Iridium Spark Plugs (Set of 4)",
+      "brand": "NGK",
+      "category": "engine",
+      "price": 54.99,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2015,
+          "yearTo": 2025
+        },
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2016,
+          "yearTo": 2024
+        }
+      ]
+    },
+    {
+      "id": "ngk-redtop-coilpacks",
+      "sku": "NGK-U5014-R4",
+      "name": "NGK High-Output Ignition Coil Pack Kit (Set of 4)",
+      "brand": "NGK",
+      "category": "engine",
+      "price": 138.0,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2024
+        },
+        {
+          "make": "Audi",
+          "model": "A4 / S4 (B9)",
+          "yearFrom": 2016,
+          "yearTo": 2024
+        }
+      ]
+    },
+    {
+      "id": "bosch-timing-belt-kit",
+      "sku": "BSH-1987946908",
+      "name": "Bosch Timing Belt & Water Pump Service Kit",
+      "brand": "Bosch",
+      "category": "engine",
+      "price": 149.99,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2013,
+          "yearTo": 2022
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2013,
+          "yearTo": 2022
+        }
+      ]
+    },
+    {
+      "id": "bosch-maf-sensor",
+      "sku": "BSH-0281006147",
+      "name": "Bosch Hot-Film Mass Air Flow (MAF) Sensor",
+      "brand": "Bosch",
+      "category": "engine",
+      "price": 96.5,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2012,
+          "yearTo": 2021
+        },
+        {
+          "make": "BMW",
+          "model": "5 Series (G30)",
+          "yearFrom": 2016,
+          "yearTo": 2023
+        }
+      ]
+    },
+    {
+      "id": "bilstein-b14-coilovers",
+      "sku": "BIL-47251588",
+      "name": "Bilstein B14 PSS Height-Adjustable Coilover Kit",
+      "brand": "Bilstein",
+      "category": "suspension",
+      "price": 895.0,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2015,
+          "yearTo": 2025
+        },
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2013,
+          "yearTo": 2024
+        }
+      ]
+    },
+    {
+      "id": "bilstein-b6-front-damper",
+      "sku": "BIL-35229872",
+      "name": "Bilstein B6 Performance Front Monotube Strut (Single)",
+      "brand": "Bilstein",
+      "category": "suspension",
+      "price": 184.0,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2012,
+          "yearTo": 2023
+        },
+        {
+          "make": "Ford",
+          "model": "Focus ST / RS (Mk3/Mk4)",
+          "yearFrom": 2015,
+          "yearTo": 2023
+        }
+      ]
+    },
+    {
+      "id": "eibach-pro-kit-springs",
+      "sku": "EIB-E101502102",
+      "name": "Eibach Pro-Kit Progressive Lowering Springs (Set of 4)",
+      "brand": "Bilstein",
+      "category": "suspension",
+      "price": 189.99,
+      "compatibility": [
+        {
+          "make": "Ford",
+          "model": "Fiesta ST (Mk8)",
+          "yearFrom": 2018,
+          "yearTo": 2024
+        },
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        }
+      ]
+    },
+    {
+      "id": "lemforder-control-arm-pair",
+      "sku": "LFD-3695401-PR",
+      "name": "OE Forged Aluminium Front Lower Control Arm Pair",
+      "brand": "Bilstein",
+      "category": "suspension",
+      "price": 156.0,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2012,
+          "yearTo": 2023
+        },
+        {
+          "make": "BMW",
+          "model": "1 Series (F20/F40)",
+          "yearFrom": 2012,
+          "yearTo": 2019
+        }
+      ]
+    },
+    {
+      "id": "yuasa-ybx9096-agm",
+      "sku": "YUA-YBX9096-AGM",
+      "name": "Yuasa YBX9096 AGM Start-Stop Car Battery (12V 70Ah 760A)",
+      "brand": "Yuasa",
+      "category": "batteries",
+      "price": 149.99,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2012,
+          "yearTo": 2024
+        },
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2014,
+          "yearTo": 2025
+        }
+      ]
+    },
+    {
+      "id": "bosch-s5-a13-agm",
+      "sku": "BSH-0092S5A130",
+      "name": "Bosch S5 A13 Silver AGM Battery (12V 95Ah 850A)",
+      "brand": "Bosch",
+      "category": "batteries",
+      "price": 189.0,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "5 Series (G30)",
+          "yearFrom": 2016,
+          "yearTo": 2024
+        },
+        {
+          "make": "Mercedes-Benz",
+          "model": "E-Class (W213)",
+          "yearFrom": 2016,
+          "yearTo": 2024
+        },
+        {
+          "make": "Porsche",
+          "model": "Macan S / GTS",
+          "yearFrom": 2015,
+          "yearTo": 2024
+        }
+      ]
+    },
+    {
+      "id": "osram-nightbreaker-d1s",
+      "sku": "OSR-66140XNL-2",
+      "name": "Osram Night Breaker Laser D1S Xenon Bulbs (Twin Pack)",
+      "brand": "Bosch",
+      "category": "lighting",
+      "price": 112.0,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2012,
+          "yearTo": 2018
+        },
+        {
+          "make": "Audi",
+          "model": "A4 / S4 (B9)",
+          "yearFrom": 2015,
+          "yearTo": 2020
+        },
+        {
+          "make": "Porsche",
+          "model": "911 Carrera / GT3 (991/992)",
+          "yearFrom": 2012,
+          "yearTo": 2020
+        }
+      ]
+    },
+    {
+      "id": "philips-ultinon-pro6000-h7",
+      "sku": "PHL-11972U6000",
+      "name": "Philips Ultinon Pro6000 Boost H7 LED Headlight Bulbs",
+      "brand": "Bosch",
+      "category": "lighting",
+      "price": 89.99,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Polo GTI (AW)",
+          "yearFrom": 2018,
+          "yearTo": 2024
+        },
+        {
+          "make": "Ford",
+          "model": "Fiesta ST (Mk8)",
+          "yearFrom": 2018,
+          "yearTo": 2023
+        }
+      ]
+    },
+    {
+      "id": "akrapovic-slip-on-m3",
+      "sku": "AKR-SBM34003H",
+      "name": "Akrapovic Evolution Titanium Slip-On Exhaust System",
+      "brand": "Akrapovic",
+      "category": "exhaust",
+      "price": 2890.0,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "M2 / M3 / M4 (F80/G80)",
+          "yearFrom": 2021,
+          "yearTo": 2026
+        }
+      ]
+    },
+    {
+      "id": "milltek-catback-golf-r",
+      "sku": "MLK-SSXVW624",
+      "name": "Milltek Sport Valved Cat-Back Exhaust (Brushed Titanium Tips)",
+      "brand": "Akrapovic",
+      "category": "exhaust",
+      "price": 1185.0,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2020,
+          "yearTo": 2026
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2021,
+          "yearTo": 2026
+        }
+      ]
+    },
+    {
+      "id": "scorpion-sports-cat-downpipe",
+      "sku": "SCP-SFDC091",
+      "name": "200-Cell High-Flow Sports Cat Downpipe (Stainless)",
+      "brand": "Akrapovic",
+      "category": "exhaust",
+      "price": 495.0,
+      "compatibility": [
+        {
+          "make": "Ford",
+          "model": "Focus ST / RS (Mk3/Mk4)",
+          "yearFrom": 2019,
+          "yearTo": 2024
+        },
+        {
+          "make": "Ford",
+          "model": "Fiesta ST (Mk8)",
+          "yearFrom": 2018,
+          "yearTo": 2024
+        }
+      ]
+    },
+    {
+      "id": "michelin-pilot-sport-5",
+      "sku": "MCH-PS5-2353519",
+      "name": "Michelin Pilot Sport 5 UHP Tyre (235/35 ZR19 91Y XL)",
+      "brand": "Michelin",
+      "category": "wheels-tyres",
+      "price": 174.99,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2026
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2015,
+          "yearTo": 2026
+        },
+        {
+          "make": "Ford",
+          "model": "Focus ST / RS (Mk3/Mk4)",
+          "yearFrom": 2016,
+          "yearTo": 2024
+        }
+      ]
+    },
+    {
+      "id": "apex-forged-19-wheel",
+      "sku": "APX-FG10-1985-5112",
+      "name": "Forged 10-Spoke Satin Gunmetal Motorsport Wheel (19\u00d78.5J)",
+      "brand": "Michelin",
+      "category": "wheels-tyres",
+      "price": 445.0,
+      "compatibility": [
+        {
+          "make": "Volkswagen",
+          "model": "Golf GTI / R (Mk7/Mk8)",
+          "yearFrom": 2014,
+          "yearTo": 2026
+        },
+        {
+          "make": "Audi",
+          "model": "A3 / S3 / RS3 (8V/8Y)",
+          "yearFrom": 2014,
+          "yearTo": 2026
+        },
+        {
+          "make": "Mercedes-Benz",
+          "model": "A-Class / A45 AMG (W177)",
+          "yearFrom": 2018,
+          "yearTo": 2026
+        }
+      ]
+    },
+    {
+      "id": "bmw-b58-spark-kit",
+      "sku": "NGK-94201-6",
+      "name": "NGK Laser Iridium B58 6-Cylinder Spark Plug Kit (Set of 6)",
+      "brand": "NGK",
+      "category": "engine",
+      "price": 84.99,
+      "compatibility": [
+        {
+          "make": "BMW",
+          "model": "3 Series (F30/G20)",
+          "yearFrom": 2015,
+          "yearTo": 2025
+        },
+        {
+          "make": "BMW",
+          "model": "1 Series (F20/F40)",
+          "yearFrom": 2016,
+          "yearTo": 2019
+        }
+      ]
+    },
+    {
+      "id": "brembo-porsche-rear-discs",
+      "sku": "BRM-09C88111",
+      "name": "Brembo High-Carbon Drilled Rear Brake Discs (Pair)",
+      "brand": "Brembo",
+      "category": "brakes",
+      "price": 238.0,
+      "compatibility": [
+        {
+          "make": "Porsche",
+          "model": "911 Carrera / GT3 (991/992)",
+          "yearFrom": 2012,
+          "yearTo": 2024
+        },
+        {
+          "make": "Porsche",
+          "model": "718 Cayman / Boxster GTS",
+          "yearFrom": 2016,
+          "yearTo": 2024
+        }
+      ]
+    }
+  ],
+  "demoPlates": {
+    "AB19XYZ": {
+      "make": "BMW",
+      "model": "3 Series (F30/G20)",
+      "year": 2019,
+      "engine": "3.0T B58 (374 bhp)"
+    },
+    "YP21VRS": {
+      "make": "Volkswagen",
+      "model": "Golf GTI / R (Mk7/Mk8)",
+      "year": 2021,
+      "engine": "2.0 TSI R (320 bhp)"
+    },
+    "GN68BMW": {
+      "make": "BMW",
+      "model": "M2 / M3 / M4 (F80/G80)",
+      "year": 2018,
+      "engine": "3.0 Twin-Turbo S58 (510 bhp)"
+    },
+    "KW17GTI": {
+      "make": "Volkswagen",
+      "model": "Golf GTI / R (Mk7/Mk8)",
+      "year": 2017,
+      "engine": "2.0 TSI EA888 (245 bhp)"
+    },
+    "V800AMV": {
+      "make": "Porsche",
+      "model": "911 Carrera / GT3 (991/992)",
+      "year": 2020,
+      "engine": "3.0 Twin-Turbo Flat-6 (385 bhp)"
+    },
+    "ST22ECO": {
+      "make": "Ford",
+      "model": "Fiesta ST (Mk8)",
+      "year": 2022,
+      "engine": "1.5 EcoBoost 3-Cyl (200 bhp)"
+    }
+  }
+}
