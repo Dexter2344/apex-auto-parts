@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --apex-bg: #0b0c0e;
+    --apex-surface: #121418;
+    --apex-card: #17191e;
+    --apex-elevated: #1d2027;
+    --apex-border: #262933;
+    --apex-text: #f4f5f7;
+    --apex-muted: #a1a7b4;
+    --apex-red: #dc2626;
+    --apex-red-bright: #ef4444;
+    --apex-red-deep: #7f1d1d;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+    background-color: var(--apex-bg);
+    color: var(--apex-text);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    scroll-behavior: smooth;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #ef4444;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', system-ui, sans-serif;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.font-sku {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+.tabular-slashed {
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+/* Venom CTA Button Hover Effect: fast GPU-composited crimson fluid sheen */
+.venom-cta {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms ease;
+}
+
+.venom-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(115deg, transparent 0%, rgba(255, 255, 255, 0.22) 48%, transparent 64%);
+  transform: translateX(-115%) skewX(-18deg);
+  transition: transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.venom-cta:hover::before {
+  transform: translateX(115%) skewX(-18deg);
+}
+
+.venom-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -8px rgba(220, 38, 38, 0.48);
+}
+
+.venom-cta:active {
+  transform: translateY(0);
+}
+
+/* Subtle dark-tinted surface shadow */
+.apex-shadow {
+  box-shadow: 0 18px 40px -16px rgba(4, 5, 7, 0.85), 0 8px 20px -12px rgba(220, 38, 38, 0.14);
+}
+
+/* Eased charcoal gradient overlay for photography */
+.apex-scrim-hero {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 12, 14, 0.94) 0%,
+    rgba(11, 12, 14, 0.82) 45%,
+    rgba(11, 12, 14, 0.42) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+  .venom-cta,
+  .venom-cta::before {
+    transition: none;
+  }
+  .venom-cta:hover {
+    transform: none;
+  }
+}

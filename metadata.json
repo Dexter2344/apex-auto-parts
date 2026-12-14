@@ -1,0 +1,6 @@
+{
+  "name": "Apex Auto Parts",
+  "description": "UK genuine OEM & performance car parts with reg-plate fitment matching and next-day delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
